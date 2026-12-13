@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop – Kebena Roasters</title>
+  <meta name="description" content="Order Kebena Roasters coffee beans in 250 g and 1 kg bags.">
+  <link rel="icon" type="image/svg+xml" href="images/logo-emblem.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Noto+Sans+Ethiopic:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="navbar navbar-expand-lg site-nav" aria-label="Main navigation">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><img src="images/logo-emblem.svg" alt="">Kebena Roasters</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item dropdown nav-split">
+          <a class="nav-link" href="coffee.html">Our Coffee</a>
+          <button class="nav-link dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false"><span class="visually-hidden">Open the Our Coffee menu</span></button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="coffee.html">Our Coffee<small>the overview</small></a></li>
+            <li><a class="dropdown-item" href="yirgacheffe.html">Yirgacheffe<small>floral, light</small></a></li>
+            <li><a class="dropdown-item" href="sidama.html">Sidama<small>berry, full body</small></a></li>
+            <li><a class="dropdown-item" href="guji.html">Guji<small>jammy fruit</small></a></li>
+            <li><a class="dropdown-item" href="limu.html">Limu<small>balanced, gentle</small></a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link active" href="shop.html" aria-current="page">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="story.html">Our Story</a></li>
+        <li class="nav-item dropdown nav-split">
+          <a class="nav-link" href="brew-guides.html">Brew Guides</a>
+          <button class="nav-link dropdown-toggle dropdown-toggle-split" type="button" data-bs-toggle="dropdown" aria-expanded="false"><span class="visually-hidden">Open the Brew Guides menu</span></button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="brew-guides.html">Brew Guides<small>the overview</small></a></li>
+            <li><a class="dropdown-item" href="brew-v60.html">Pour-over (V60)<small>clean and bright</small></a></li>
+            <li><a class="dropdown-item" href="brew-french-press.html">French press<small>full body</small></a></li>
+            <li><a class="dropdown-item" href="brew-espresso.html">Espresso<small>short and strong</small></a></li>
+            <li><a class="dropdown-item" href="brew-jebena.html">The jebena way<small>the ceremony</small></a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="page-head">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Shop</li></ol></nav>
+      <h1>Shop</h1>
+      <p>Whole-bean coffee in 250 g and 1 kg bags, roasted in small batches.</p>
+    </div>
+  </header>
+
+  <section class="block" aria-labelledby="shop-title">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-8">
+          <h2 id="shop-title" class="mb-3">Our coffees</h2>
+          <p>Choose a bag size, add it to your order, and send us the request. We confirm by email, then arrange payment and delivery. Not sure which to pick? Start with our <a href="brew-guides.html">brew guides</a>.</p>
+          <div class="mt-4">
+          <div class="product">
+            <img class="photo" src="images/thumb-yirgacheffe.jpg" alt="An orange cup filled with roasted coffee beans beside a halved pomegranate" width="160" height="160" loading="lazy">
+            <div>
+              <h3>Yirgacheffe</h3>
+              <p class="notes">Light roast. Jasmine, bergamot, lemon, peach.</p>
+              <p>Whole bean, roasted to order. <a href="yirgacheffe.html">See the details</a>.</p>
+            </div>
+            <div class="buy">
+              <label for="size-yirgacheffe" class="visually-hidden">Bag size for Yirgacheffe</label>
+              <select id="size-yirgacheffe" class="form-select" data-id="yirgacheffe"></select>
+              <button type="button" class="btn btn-clay add" data-id="yirgacheffe">Add to order</button>
+            </div>
+          </div>
+          <div class="product">
+            <img class="photo" src="images/thumb-sidama.jpg" alt="Three woven baskets filled with ripe red coffee cherries under the trees" width="160" height="160" loading="lazy">
+            <div>
+              <h3>Sidama</h3>
+              <p class="notes">Medium-light roast. Blueberry, dark berry, fudge.</p>
+              <p>Whole bean, roasted to order. <a href="sidama.html">See the details</a>.</p>
+            </div>
+            <div class="buy">
+              <label for="size-sidama" class="visually-hidden">Bag size for Sidama</label>
+              <select id="size-sidama" class="form-select" data-id="sidama"></select>
+              <button type="button" class="btn btn-clay add" data-id="sidama">Add to order</button>
+            </div>
+          </div>
+          <div class="product">
+            <img class="photo" src="images/thumb-guji.jpg" alt="Roasted coffee beans pouring from a white scoop" width="160" height="160" loading="lazy">
+            <div>
+              <h3>Guji</h3>
+              <p class="notes">Light-medium roast. Blackberry, jasmine, peach.</p>
+              <p>Whole bean, roasted to order. <a href="guji.html">See the details</a>.</p>
+            </div>
+            <div class="buy">
+              <label for="size-guji" class="visually-hidden">Bag size for Guji</label>
+              <select id="size-guji" class="form-select" data-id="guji"></select>
+              <button type="button" class="btn btn-clay add" data-id="guji">Add to order</button>
+            </div>
+          </div>
+          <div class="product">
+            <img class="photo" src="images/thumb-limu.jpg" alt="A hand tipping a small woven basket of ripe coffee cherries over a drying bed" width="160" height="160" loading="lazy">
+            <div>
+              <h3>Limu (Kebena)</h3>
+              <p class="notes">Medium roast. Spice, red wine, citrus.</p>
+              <p>Whole bean, roasted to order. <a href="limu.html">See the details</a>.</p>
+            </div>
+            <div class="buy">
+              <label for="size-limu" class="visually-hidden">Bag size for Limu (Kebena)</label>
+              <select id="size-limu" class="form-select" data-id="limu"></select>
+              <button type="button" class="btn btn-clay add" data-id="limu">Add to order</button>
+            </div>
+          </div>
+          </div>
+          <p class="mt-4"><small>Kebena Roasters is a fictional company, so no real orders are taken and prices are examples.</small></p>
+        </div>
+        <aside class="col-lg-4" aria-labelledby="cart-title">
+          <div class="cart">
+            <h2 id="cart-title">Your order</h2>
+            <p id="empty">Your order is empty. Add a coffee to start.</p>
+            <ul id="items" aria-live="polite"></ul>
+            <div class="total"><span>Total</span><span id="total">€0.00</span></div>
+            <button type="button" id="send" class="btn btn-clay w-100" disabled>Send order request</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+(function(){
+  var P={
+    yirgacheffe:{name:'Yirgacheffe',prices:{250:13.5,1000:46}},
+    sidama:{name:'Sidama',prices:{250:12.5,1000:42}},
+    guji:{name:'Guji',prices:{250:13.5,1000:46}},
+    limu:{name:'Limu (Kebena)',prices:{250:11.5,1000:39}}
+  };
+  var cart={};
+  var fmt=new Intl.NumberFormat('en-IE',{style:'currency',currency:'EUR'});
+  function label(s){return s==1000?'1 kg':s+' g';}
+  Object.keys(P).forEach(function(id){
+    var sel=document.getElementById('size-'+id);
+    Object.keys(P[id].prices).forEach(function(s){
+      var o=document.createElement('option');o.value=s;
+      o.textContent=label(s)+' – '+fmt.format(P[id].prices[s]);sel.appendChild(o);
+    });
+  });
+  function render(){
+    var ul=document.getElementById('items');ul.textContent='';
+    var total=0,keys=Object.keys(cart);
+    keys.forEach(function(k){
+      var c=cart[k],p=P[c.id],line=p.prices[c.size]*c.qty;total+=line;
+      var li=document.createElement('li');
+      var t=document.createElement('span');t.textContent=p.name+' ('+label(c.size)+') × '+c.qty;
+      var q=document.createElement('span');q.className='qty';
+      var m=document.createElement('button');m.type='button';m.textContent='−';m.setAttribute('aria-label','Remove one '+p.name);
+      var a=document.createElement('button');a.type='button';a.textContent='+';a.setAttribute('aria-label','Add one '+p.name);
+      m.onclick=function(){cart[k].qty--;if(cart[k].qty<1)delete cart[k];render();};
+      a.onclick=function(){cart[k].qty++;render();};
+      q.appendChild(m);q.appendChild(a);li.appendChild(t);li.appendChild(q);ul.appendChild(li);
+    });
+    document.getElementById('empty').hidden=keys.length>0;
+    document.getElementById('total').textContent=fmt.format(total);
+    document.getElementById('send').disabled=keys.length===0;
+  }
+  document.querySelectorAll('.add').forEach(function(b){
+    b.addEventListener('click',function(){
+      var id=b.dataset.id,size=document.getElementById('size-'+id).value,k=id+'-'+size;
+      if(!cart[k])cart[k]={id:id,size:size,qty:0};
+      cart[k].qty++;render();
+    });
+  });
+  document.getElementById('send').addEventListener('click',function(){
+    var lines=Object.keys(cart).map(function(k){var c=cart[k];return P[c.id].name+' ('+label(c.size)+') x '+c.qty;});
+    try{sessionStorage.setItem('kebenaOrder',lines.join('\n')+'\nTotal: '+document.getElementById('total').textContent);}catch(e){}
+    window.location.href='contact.html';
+  });
+  render();
+})();
+</script>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3">
+        <img src="images/logo-emblem.svg" alt="Kebena Roasters emblem" class="mb-3">
+        <p class="mb-1"><strong>Roasted slowly. Shared warmly.</strong></p>
+        <p class="mb-2"><span lang="am">አመሰግናለሁ</span> · Thank you for visiting</p>
+        <small>Kebena Roasters is a fictional company created for a university multimedia project.</small>
+        <p class="credits mt-2"><small>Photo credits: ceremony and coffee-bar photos and the promo film by Adonay Samson Gebrewold. Coffee cherry and bean photos come from free online image collections and were edited for this site.</small></p>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h3 class="h6">Coffee</h3>
+        <ul>
+          <li><a href="coffee.html">All origins</a></li>
+          <li><a href="yirgacheffe.html">Yirgacheffe</a></li>
+          <li><a href="sidama.html">Sidama</a></li>
+          <li><a href="guji.html">Guji</a></li>
+          <li><a href="limu.html">Limu</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h3 class="h6">Brewing</h3>
+        <ul>
+          <li><a href="brew-guides.html">All guides</a></li>
+          <li><a href="brew-v60.html">Pour-over (V60)</a></li>
+          <li><a href="brew-french-press.html">French press</a></li>
+          <li><a href="brew-espresso.html">Espresso</a></li>
+          <li><a href="brew-jebena.html">The jebena way</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h3 class="h6">Visit</h3>
+        <ul>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="story.html">Our Story</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
