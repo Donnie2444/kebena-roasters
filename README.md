@@ -14,7 +14,7 @@ built around the Ethiopian coffee ceremony and the origins where coffee began.
 <br>
 
 [![Live site](https://img.shields.io/badge/Live_site-kebenaroasters.kesug.com-C4623A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kebenaroasters.kesug.com)
-[![Watch the film](https://img.shields.io/badge/Watch_the_film-57_seconds-2B1B14?style=for-the-badge&logo=youtube&logoColor=white)](video/kebena-promo.mp4)
+[![Watch the film](https://img.shields.io/badge/Watch_the_film-57_seconds-2B1B14?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/shorts/Z3IDcdbSezk)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -106,6 +106,8 @@ Drag the slider and the same handful of beans turns from green to roasted, next 
 A 57-second promo in two parts, **the ceremony** and **the craft**, made from several clips and photos.
 
 https://github.com/user-attachments/assets/c5bef9b3-77b0-4705-b89a-557aa164d945
+
+<p align="center">▶️ <b><a href="https://youtube.com/shorts/Z3IDcdbSezk">Watch it on YouTube</a></b></p>
 
 | | Details |
 |---|---|
