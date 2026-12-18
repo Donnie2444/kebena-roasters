@@ -105,7 +105,7 @@ Drag the slider and the same handful of beans turns from green to roasted, next 
 ### The film
 A 57-second promo in two parts, **the ceremony** and **the craft**, made from several clips and photos.
 
-<p align="center"><a href="video/kebena-promo.mp4"><img src="docs/video-thumb.jpg" alt="Thumbnail of the promo film: pouring milk for a cappuccino, with a play button. Click to watch." width="100%"></a></p>
+https://github.com/user-attachments/assets/c5bef9b3-77b0-4705-b89a-557aa164d945
 
 | | Details |
 |---|---|
