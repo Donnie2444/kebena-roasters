@@ -71,6 +71,12 @@
           <p>We usually reply within two working days. Looking for a coffee to order? Browse the <a href="shop.html">shop</a> first, then send your order request here.</p>
 
           <div id="notice-ok" class="notice ok" role="status" hidden><span lang="am">አመሰግናለሁ</span>! <strong>Thank you.</strong> Your message was sent, and we will reply by email soon.</div>
+          <div id="notice-order" class="notice ok" role="status" hidden>
+            <p class="mb-2"><span lang="am">አመሰግናለሁ</span>! <strong>Your order request was received.</strong></p>
+            <p class="mb-2">Order number: <strong id="order-ref"></strong></p>
+            <div id="order-summary"></div>
+            <p class="mb-0 mt-2"><small>This is an order request, not a payment. We will email you within two working days to confirm the total, the delivery date and how to pay.</small></p>
+          </div>
           <div id="notice-bad" class="notice bad" role="alert" hidden>
             <strong>Please fix the following:</strong>
             <ul id="notice-list" class="mb-0"></ul>
@@ -100,10 +106,36 @@
                   <option>Visit or tasting</option>
                 </select>
               </div>
+              <fieldset id="delivery" class="col-12 delivery" hidden>
+                <legend class="form-label" style="font-size:1rem;font-weight:600">Delivery address</legend>
+                <p class="mb-2"><small>We need this to send your coffee. Fields marked * are required.</small></p>
+                <div class="row g-3">
+                  <div class="col-12">
+                    <label for="street" class="form-label">Street and house number *</label>
+                    <input id="street" name="street" type="text" class="form-control" minlength="3" maxlength="120" autocomplete="street-address">
+                  </div>
+                  <div class="col-md-4">
+                    <label for="postcode" class="form-label">Postcode *</label>
+                    <input id="postcode" name="postcode" type="text" class="form-control" minlength="3" maxlength="12" autocomplete="postal-code">
+                  </div>
+                  <div class="col-md-8">
+                    <label for="city" class="form-label">City *</label>
+                    <input id="city" name="city" type="text" class="form-control" minlength="2" maxlength="60" autocomplete="address-level2">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="country" class="form-label">Country *</label>
+                    <input id="country" name="country" type="text" class="form-control" minlength="2" maxlength="60" autocomplete="country-name" value="Croatia">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="phone" class="form-label">Phone (optional)</label>
+                    <input id="phone" name="phone" type="tel" class="form-control" maxlength="25" autocomplete="tel">
+                  </div>
+                </div>
+              </fieldset>
               <div class="col-12">
                 <label for="message" class="form-label">Message</label>
                 <textarea id="message" name="message" class="form-control" rows="7" required minlength="10" maxlength="3000"></textarea>
-                <p id="order-note" class="mt-2 mb-0" hidden><small>We added the order you built in the shop. Add your address and any questions below it.</small></p>
+                <p id="order-note" class="mt-2 mb-0" hidden><small>We added the order you built in the shop. Fill in your delivery address above, and add any questions to the message.</small></p>
               </div>
               <div class="col-12">
                 <button type="submit" class="btn btn-clay">Send message</button>
@@ -180,6 +212,6 @@
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="js/contact.js?v=5"></script>
+<script src="js/contact.js?v=6"></script>
 </body>
 </html>
